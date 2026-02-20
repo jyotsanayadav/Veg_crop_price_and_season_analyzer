@@ -1,0 +1,9 @@
+Crop,Season,State,Rainfall(mm),Demand Index,Price (₹/kg)
+Potato,Rabi,UP,400,7.5,28
+Tomato,Kharif,MH,900,8.9,24
+Onion,Rabi,RJ,350,6.8,32
+Carrot,All,DL,650,9.2,45
+Cabbage,Rabi,PB,300,6.0,34
+Spinach,All,KA,700,8.0,20
+Peas,Rabi,PB,320,7.1,58
+Cauliflower,Rabi,UP,410,7.3,40
